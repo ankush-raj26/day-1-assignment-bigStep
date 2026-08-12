@@ -1,0 +1,4 @@
+
+store 1 revenue is 52000
+store 2 revenue is 17000
+store 3 revenue is 10000

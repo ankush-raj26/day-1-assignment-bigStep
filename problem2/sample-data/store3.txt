@@ -1,0 +1,4 @@
+[
+  { "name": "Headphones", "price": 3000, "quantity": 2 },
+  { "name": "Webcam", "price": 4000, "quantity": 1 }
+]
